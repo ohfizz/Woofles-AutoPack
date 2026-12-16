@@ -1,4 +1,4 @@
-# vvoofles 1.0
+# Woofles AutoPack
 
 Screen test tool for a Roblox Studio session. It watches for the Open Pack and Repack buttons and clicks them. F8 stops it from any window. Ctrl+C stops it while this window is focused. Moving the mouse to the top-left corner is the emergency stop.
 
